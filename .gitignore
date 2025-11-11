@@ -1,0 +1,60 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+develop-eggs/
+.eggs/
+*.manifest
+*.spec
+*.sqlite3
+pip-wheel-metadata/
+pyvenv.cfg
+
+# === Virtual Environments ===
+venv/
+.venv/
+env/
+ENV/
+venv*/
+venv310/
+env*/
+
+# === IDEs / Editors ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Logs / Config ===
+*.log
+*.pot
+*.mo
+*.cfg
+*.ini
+
+# === Testing ===
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.coverage.*
+nosetests.xml
+coverage.xml
+
+# === Notebooks ===
+.ipynb_checkpoints/
+
+# === OS / Misc ===
+.DS_Store
+Thumbs.db
+
+# === Local environment ===
+.env
+.env.*
